@@ -1,0 +1,37 @@
+def numb1(s):
+    if s.count('AA')==1 and s.count('A')==2 and s.count('B')==0 and s.count('C')==0:
+        return True
+def numb2(s):
+    if s.count('AB')==1 and s.count('A')==1 and s.count('B')==1 and s.count('C')==0:
+        return True
+def numb3(s):
+    if s.count('AC')==1 and s.count('A')==1 and s.count('B')==0 and s.count('C')==1:
+        return True
+def numb4(s):
+    if s.count('BB')==1 and s.count('B')==2 and s.count('A')==0 and s.count('C')==0:
+        return True
+def numb5(s):
+    if s.count('BA')==1 and s.count('B')==1 and s.count('A')==1 and s.count('C')==0:
+        return True
+def numb6(s):
+    if s.count('BC')==1 and s.count('B')==1 and s.count('C')==1 and s.count('A')==0:
+        return True
+def numb7(s):
+    if s.count('CC')==1 and s.count('C')==2 and s.count('B')==0 and s.count('A')==0:
+        return True
+def numb8(s):
+    if s.count('CA')==1 and s.count('C')==1 and s.count('B')==0 and s.count('A')==1:
+        return True
+def numb9(s):
+    if s.count('CB')==1 and s.count('C')==1 and s.count('B')==1 and s.count('A')==0:
+        return True
+
+from itertools import*
+count = 0
+for x in product('0123456789ABC',repeat = 6):
+    s = ''.join(x)
+    if s[0]!='0':
+        if s.count('0')>=2 and ( numb1(s) or numb2(s) or numb3(s) or numb4(s) or numb5(s) or numb6(s) or numb7(s) or numb8(s) or numb9(s) ):
+            count+=1
+
+print(count)
