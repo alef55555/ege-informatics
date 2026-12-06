@@ -1,0 +1,9 @@
+from itertools import*
+count = 0
+ans = 0
+for x in product('АЖИМНУЧ',repeat = 6):
+    s = ''.join(x)
+    count+=1
+    if count%2==0 and s[0]!='Ж' and s.count('Ч')<2:
+        ans+=1
+print(ans)
