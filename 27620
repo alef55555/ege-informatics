@@ -1,0 +1,7 @@
+from itertools import*
+count=0
+for x in product('ИРСТУЦ',repeat = 5):
+    s = ''.join(x)
+    count+=1
+    if s.count('И')==2 and s.count('ЦЦ')==0:
+        print(count)
