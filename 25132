@@ -1,0 +1,9 @@
+from itertools import*
+count = 0
+sum = 0
+for x in product('АГДЕЙСЭ',repeat = 6):
+    s = ''.join(x)
+    count+=1
+    if s.count('ЕГЭ')>0:
+        sum+=count
+print(sum)
