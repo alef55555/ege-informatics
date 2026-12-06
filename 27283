@@ -1,0 +1,8 @@
+from itertools import*
+count = 0
+for x in product('АЕИЛНОПЦ',repeat = 5):
+    s = ''.join(x)
+    count+=1
+    if count%2!=0 and s[0]!='А' and s[4]!='А' and s.count('Л')>2:
+        print(count)
+        break
