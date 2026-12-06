@@ -1,0 +1,17 @@
+def f(b):
+    b[len(b)-1]+=1
+    for i in range(len(b)-1,0,-1):
+        if b[i] == 6:
+            b[i]=0
+            b[i-1] +=1
+count = 1
+ans = 0
+a = ['В','Е','К','О','Т','Ц']
+b = [0,0,0,0,0,0]
+while b!=[5,5,5,5,5,5]:
+    count+=1
+    f(b)
+    if count%2!=0 and b.count(0) == 0 and b.count(1) == 0 and b.count(2) == 0 and b.count(4) == 2 and b.count(5) == 1:
+        ans+=1
+
+print(ans)
