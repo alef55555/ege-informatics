@@ -1,0 +1,15 @@
+from itertools import *
+
+count = 0
+a = 'АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦШЩЪЫЬЭЮЯ'
+b = a[::-1]
+
+for x in product(b, repeat=11):
+    s = ''.join(x)
+    count += 1
+    if s == 'ИНФОРМАТИКА':
+        print(count)
+        break
+
+
+##НЕ СЧИТАЕТ, очень долго
