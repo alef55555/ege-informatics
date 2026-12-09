@@ -1,0 +1,21 @@
+from itertools import*
+count = 0
+count1 = 0
+ans_sum = 0
+
+for x in product('АИКЛМЬ',repeat = 6):
+    s = ''.join(x)
+    count+=1
+    if s[0] == 'К' and s[5] == 'Ь' and s.count('А')==1 and s.count('И')==1 and s.count('Л')==1 and s.count('М')==1:
+        count1 = 0
+        for x1 in product('АИКЛМЬ',repeat = 6):
+            s1 = ''.join(x1)
+            count1+=1
+            if s1==s[::-1] and count == count1-26655:
+                while count>0:
+                    ans_sum+=count%10
+                    count//=10
+                print(ans_sum)
+                break
+        if ans_sum > 0:
+            break
