@@ -21,7 +21,7 @@ def numb1(b):
                 count += 1
             num //= 13
 
-        if count == 4:
+        if count == 4: 
             return True
 
     return False
