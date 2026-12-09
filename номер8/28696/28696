@@ -1,0 +1,35 @@
+def f(b):
+    b[len(b)-1]+=1
+    for i in range(len(b)-1,0,-1):
+        if b[i]==14:
+            b[i]=0
+            b[i-1]+=1
+
+def numb1(b):
+  s = ''.join(a[x] for x in b)
+  num = int(s,14)
+  count = 0
+
+  for i in range(3):
+      if s[i]==s[i+2] and int(s[i],14)%2!=0:
+          count+=1
+  if count>0:
+      while num>0:  
+          b = num % 14
+          if b%2!=0:
+              count+=1
+          num//=14
+      if count == 3:
+        return True
+  return False
+
+a = ['0','1','2','3','4','5','6','7','8','9','A','B','C','D']
+b = [1,0,0,0,0]
+count = 1
+ans = 0
+while b!= [13,13,13,13,13]:
+    f(b)
+    count+=1
+    if numb1(b):
+        ans+=1
+print(ans)
