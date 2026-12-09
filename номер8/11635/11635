@@ -1,0 +1,12 @@
+from itertools import *
+
+count = 0
+for x in product('01234567',repeat = 27):
+    s =''.join(x)
+    if s[0]!='0':
+        if s==s[::-1]:
+            print(s)
+            count+=1
+print(count%(10**9+7))
+
+##НЕ РАБОТАЕТ
