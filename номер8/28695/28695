@@ -15,11 +15,11 @@ def numb1(b):
             count += 1
 
     if count > 0:
-        while a > 0:
-            b = a % 13
+        while num > 0:
+            b = num % 13
             if b % 2 != 0:
                 count += 1
-            a //= 13
+            num //= 13
 
         if count == 4:
             return True
