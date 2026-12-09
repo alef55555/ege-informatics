@@ -1,0 +1,14 @@
+from itertools import *
+
+count = 0
+for x in product('ГОЛ', repeat=20):
+    s = ''.join(x)
+    if ('ГГ' not in s and 'ОО' not in s and 'ЛЛ' not in s):
+        if s[0] != 'Г' and s[-1] != 'Г':
+            if s[i]=='Г':
+                for i in range(18):
+                    if s[i-1]!='Г' and s[i-1]!=s[i+1]:
+                        count+=1
+print(count)
+
+#НЕ РАБОТАЕТ
