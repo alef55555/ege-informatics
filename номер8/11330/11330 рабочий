@@ -1,0 +1,12 @@
+a = 'АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ'
+b = a[::-1]
+count = 1
+s = 'ИНФОРМАТИКА'
+
+for i in range(11):
+    for elem in b:
+        if elem == s[i]:
+            break
+        count += 33**(10-i)
+
+print(count)
