@@ -1,0 +1,3 @@
+for x in range(1,6):
+    if len(str(int(f'{x}',6))) == 2 and len(str(int(f'{x}',5))) == 3 and int(f'{x}',11)%11==1:
+        print(x)
