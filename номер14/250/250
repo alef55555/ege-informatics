@@ -1,0 +1,5 @@
+ans = []
+for x in range(41):
+    if bin(x)[-4:] == '1011':
+        ans.append(x)
+print(max(ans))
